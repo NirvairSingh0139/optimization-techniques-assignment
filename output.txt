@@ -1,0 +1,28 @@
+PROBLEM 1 – BIG-M
+Enter x, leave a2, step = 3
+Enter y, leave a1, step = 3
+Ingredient X = 2 kg
+Ingredient Y = 3 kg
+Minimum blend cost = 12
+
+PROBLEM 2A – VAM INITIAL PLAN
+W3 -> D2: 8 units
+W1 -> D1: 5 units
+W3 -> D4: 10 units
+W1 -> D4: 2 units
+W2 -> D3: 7 units
+W2 -> D4: 2 units
+W1: [5, 0, 0, 2]
+W2: [0, 0, 7, 2]
+W3: [0, 8, 0, 10]
+Total transportation cost = 779
+
+PROBLEM 2B – MODI OPTIMAL PLAN
+Potentials: u = [0, 50, 10], v = [19, -2, -10, 10]
+Enter W2-D2: reduced cost = -18, quantity shifted = 2
+Potentials: u = [0, 32, 10], v = [19, -2, 8, 10]
+All reduced costs are nonnegative. The plan is optimal.
+W1: [5, 0, 0, 2]
+W2: [0, 2, 7, 0]
+W3: [0, 6, 0, 12]
+Total transportation cost = 743
